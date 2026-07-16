@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá, sou Alexandre 
 
-<!--
-**Alexandre-NasCar/Alexandre-NasCar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Quality Assurance | Testes de Software
 
-Here are some ideas to get you started:
+Apresentação profissional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Resumo da transição da Engenharia Civil para QA.
+
+## Áreas de atuação
+
+- Testes manuais e funcionais
+- Automação de testes Web
+- Testes de API
+- Testes de performance
+- BDD e Gherkin
+- Documentação e relatórios de qualidade
+
+## Ferramentas
+
+Tecnologias utilizadas.
+
+## Projetos em destaque
+
+Links para o PackAndGo, portfólio QA e outros projetos.
+
+## Contato profissional
+
+LinkedIn e outras formas profissionais de contato.
